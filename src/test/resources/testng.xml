@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Wishlist UI Suite" verbose="1" parallel="none">
+    <test name="Critical flows">
+        <classes>
+            <class name="ru.otus.wishlist.tests.LandingTest"/>
+            <class name="ru.otus.wishlist.tests.AuthTest"/>
+            <class name="ru.otus.wishlist.tests.WishlistLifecycleTest"/>
+            <class name="ru.otus.wishlist.tests.GiftTest"/>
+            <class name="ru.otus.wishlist.tests.WishlistDeleteTest"/>
+        </classes>
+    </test>
+</suite>
